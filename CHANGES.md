@@ -10,7 +10,7 @@ Using the regular user account, the following actions were accessible before fix
 * GET `/api/expenses`
 * GET `/api/users`
 * PUT `/api/users/:id/role`
-* Editing another user's expense
+
 
 ---
 
